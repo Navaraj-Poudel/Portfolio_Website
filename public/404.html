@@ -1,0 +1,7 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Navaraj Poudel — Portfolio</title></head>
+<body><p>Redirecting to <a href="/">Navaraj Poudel's portfolio</a>.</p><script>
+const paths = {'/about':'about','/project':'projects','/projects':'projects','/contact':'contact','/skills':'skills'};
+const section = paths[location.pathname.replace(/\/$/, '')];
+location.replace('/' + (section ? '#' + section : ''));
+</script></body></html>
